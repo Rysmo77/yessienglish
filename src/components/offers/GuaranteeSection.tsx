@@ -11,11 +11,11 @@ export default function GuaranteeSection() {
         <div className="flex items-center gap-3 mb-6">
           <ShieldCheck size={32} className="text-brand-red" />
           <h3 className="font-heading text-xl md:text-2xl font-bold text-gray-900">
-            Ma Garantie
+            Notre Garantie
           </h3>
         </div>
         <p className="text-gray-700 leading-relaxed">
-          Je peux vous <strong className="text-gray-900">GARANTIR</strong> que votre niveau d'Anglais subira une amélioration exponentielle afin de progresser <strong className="text-gray-900">chaque 6 mois</strong>, SI VOUS ÊTES <strong className="text-gray-900">SÉRIEUX</strong> et <strong className="text-gray-900">APPLIQUEZ</strong> TOUS MES CONSEILS. Cependant si malgré votre implication, votre niveau ne progresse pas après 6 mois, vous restez 1 mois supplémentaire gratuitement jusqu'à validation de votre niveau.
+          Nous pouvons vous <strong className="text-gray-900">GARANTIR</strong> que votre niveau d'Anglais subira une amélioration exponentielle afin de progresser <strong className="text-gray-900">chaque 6 mois</strong>, SI VOUS ÊTES <strong className="text-gray-900">SÉRIEUX</strong> et <strong className="text-gray-900">APPLIQUEZ</strong> TOUS NOS CONSEILS. Cependant si malgré votre implication, votre niveau ne progresse pas après 6 mois, vous restez 1 mois supplémentaire gratuitement jusqu'à validation de votre niveau.
         </p>
       </div>
       </div>

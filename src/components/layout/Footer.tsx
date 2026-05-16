@@ -3,8 +3,8 @@ import SocialIcons from '../ui/SocialIcons';
 
 const footerLinks = [
   { path: '/', label: 'Accueil' },
-  { path: '/nos-offres', label: 'Nos offres' },
-  { path: '/pourquoi-me-choisir', label: 'Pourquoi me choisir' },
+  { path: '/nos-offres', label: 'Notre offre' },
+  { path: '/pourquoi-me-choisir', label: 'Pourquoi nous choisir' },
   { path: '/faq', label: 'FAQ' },
   { path: '/qui-suis-je', label: 'Qui suis-je' },
 ];
@@ -48,7 +48,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-5 py-2.5 rounded-lg text-sm font-medium transition-colors"
             >
-              Contactez-moi via WhatsApp
+              Contactez-nous via WhatsApp
             </a>
             <p className="text-gray-400 text-xs mt-6">
               Paiement : Wave, Orange Money (Sénégal) / PayPal (International)

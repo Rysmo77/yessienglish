@@ -5,8 +5,8 @@ import MobileMenu from './MobileMenu';
 
 const navLinks = [
   { path: '/', label: 'Accueil' },
-  { path: '/nos-offres', label: 'Nos offres' },
-  { path: '/pourquoi-me-choisir', label: 'Pourquoi me choisir' },
+  { path: '/nos-offres', label: 'Notre offre' },
+  { path: '/pourquoi-me-choisir', label: 'Pourquoi nous choisir' },
   { path: '/faq', label: 'Questions Fréquemment Posées' },
   { path: '/qui-suis-je', label: 'Qui suis-je' },
 ];

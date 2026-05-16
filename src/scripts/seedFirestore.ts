@@ -22,7 +22,7 @@ const reasons = [
   {
     icon: "Users",
     title: "Communauté de pratique",
-    description: "À ENGLISH LAB., je vous fournis un cadre propice où vous faites partie d'une communauté composée de personnes qui ont les mêmes objectifs que vous et avec qui vous êtes encouragés à pratiquer votre Anglais de manière illimitée, résolvant le fameux problème commun de \"je n'ai personne avec qui parler\".",
+    description: "À ENGLISH LAB., nous vous fournissons un cadre propice où vous faites partie d'une communauté composée de personnes qui ont les mêmes objectifs que vous et avec qui vous êtes encouragés à pratiquer votre Anglais de manière illimitée, résolvant le fameux problème commun de \"je n'ai personne avec qui parler\".",
     order: 0
   },
   {
@@ -34,7 +34,7 @@ const reasons = [
   {
     icon: "Shield",
     title: "Confiance en soi",
-    description: "Vous acquérez non seulement une compétence Cruciale qui est l'Anglais, mais également sur le plan développement personnel, vous développez de la \"Confiance en Soi\", car parler une nouvelle langue apporte une Confiance en Soi supplémentaire. Raison pour laquelle les accompagnements en groupes sont le socle de ma pédagogie, j'encourage mes apprenants à n'envoyer que des vidéos ou notes vocales où ils parlent de tout et de rien, cela leur permet de sortir de leur zone de confort, parler en faisant des erreurs et petit à petit être de moins en moins embarrassé jusqu'à atteindre une confiance en soi en parlant l'Anglais.",
+    description: "Vous acquérez non seulement une compétence Cruciale qui est l'Anglais, mais également sur le plan développement personnel, vous développez de la \"Confiance en Soi\", car parler une nouvelle langue apporte une Confiance en Soi supplémentaire. Raison pour laquelle les accompagnements en groupes sont le socle de notre pédagogie, nous encourageons nos apprenants à n'envoyer que des vidéos ou notes vocales où ils parlent de tout et de rien, cela leur permet de sortir de leur zone de confort, parler en faisant des erreurs et petit à petit être de moins en moins embarrassé jusqu'à atteindre une confiance en soi en parlant l'Anglais.",
     order: 2
   },
   {
@@ -93,7 +93,7 @@ const faqs = [
   },
   {
     question: "Quelle est la durée du programme ?",
-    answer: "J'ai 5 niveaux, chaque niveau correspond à 6 mois :\n\nA1 — Débutant\nA2 — Débutant Avancé\nB1 — Intermédiaire\nB2 — Intermédiaire avancé\nC1 — Avancé",
+    answer: "Nous avons 5 niveaux, chaque niveau correspond à 6 mois :\n\nA1 — Débutant\nA2 — Débutant Avancé\nB1 — Intermédiaire\nB2 — Intermédiaire avancé\nC1 — Avancé",
     order: 2
   },
   {
@@ -118,7 +118,7 @@ const faqs = [
   },
   {
     question: "Combien y'a t-il de personnes dans les groupes ?",
-    answer: "Entre 10 et 16 apprenants maximum.",
+    answer: "Entre 16 et 20 apprenants maximum.",
     order: 7
   },
   {
@@ -133,7 +133,7 @@ const faqs = [
   },
   {
     question: "Je veux maîtriser l'Anglais en 3 mois ?",
-    answer: "Impossible ! Je ne fais pas de formule miracle.",
+    answer: "Impossible ! Nous ne faisons pas de formule miracle.",
     order: 10
   },
   {
@@ -148,7 +148,7 @@ const faqs = [
   },
   {
     question: "Délivrez-vous un certificat ?",
-    answer: "Pour l'instant non ! La priorité est donnée à la compétence réelle.",
+    answer: "On y travaille, bien que la priorité reste la compétence réelle.",
     order: 13
   },
   {

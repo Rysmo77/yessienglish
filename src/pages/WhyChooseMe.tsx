@@ -12,7 +12,7 @@ export default function WhyChooseMe() {
     <div className="pt-32 pb-20 md:pb-28 section-padding">
       <div className="max-w-5xl mx-auto">
         <SectionTitle
-          title="Pourquoi Me Choisir"
+          title="Pourquoi Nous Choisir"
           subtitle="Ce qui fait la différence avec ENGLISH LAB."
         />
 

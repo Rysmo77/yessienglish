@@ -9,7 +9,7 @@ export const faqData = [
   },
   {
     question: "Quelle est la durée du programme ?",
-    answer: "J'ai 5 niveaux, chaque niveau correspond à 6 mois :\n\nA1 — Débutant\nA2 — Débutant Avancé\nB1 — Intermédiaire\nB2 — Intermédiaire avancé\nC1 — Avancé"
+    answer: "Nous avons 5 niveaux, chaque niveau correspond à 6 mois :\n\nA1 — Débutant\nA2 — Débutant Avancé\nB1 — Intermédiaire\nB2 — Intermédiaire avancé\nC1 — Avancé"
   },
   {
     question: "Quelles sont les horaires des séances ?",
@@ -29,7 +29,7 @@ export const faqData = [
   },
   {
     question: "Combien y'a t-il de personnes dans les groupes ?",
-    answer: "Entre 10 et 16 apprenants maximum."
+    answer: "Entre 16 et 20 apprenants maximum."
   },
   {
     question: "De quoi ai-je besoin pour les séances zoom ?",
@@ -41,7 +41,7 @@ export const faqData = [
   },
   {
     question: "Je veux maîtriser l'Anglais en 3 mois ?",
-    answer: "Impossible ! Je ne fais pas de formule miracle."
+    answer: "Impossible ! Nous ne faisons pas de formule miracle."
   },
   {
     question: "Quel Anglais enseignez-vous ?",
@@ -53,7 +53,7 @@ export const faqData = [
   },
   {
     question: "Délivrez-vous un certificat ?",
-    answer: "Pour l'instant non ! La priorité est donnée à la compétence réelle."
+    answer: "On y travaille, bien que la priorité reste la compétence réelle."
   },
   {
     question: "Que se passe-t-il si je rate une leçon ?",

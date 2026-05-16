@@ -2,11 +2,11 @@ import { useFadeIn } from '../../hooks/useFadeIn';
 import { Check, MessageCircle } from 'lucide-react';
 
 const benefits = [
-  "Conversation 24h/24h 7j/7j dans votre communauté avec vos pairs (activités + débats libres + visionnage de vidéos)",
-  "Accès à tout le curriculum complet correspondant à votre niveau",
-  "Feedbacks réguliers de votre coach sur vos erreurs",
-  "8h de séances de coaching en ligne par mois avec votre coach, de 2h par semaine (Revue de grammaire + activités en direct + conseils)",
-  "Un cadre propice pour une évolution mesurable selon votre degré d'implication"
+  "Conversation 24/7 dans votre communauté avec vos pairs (activités + débats)",
+  "Accès à tout le curriculum correspondant à votre niveau (leçons PDFs + vidéos leçons)",
+  "Feedbacks réguliers sur vos erreurs",
+  "8 séances de coaching en ligne par mois, soit 2h par semaine (Leçons + Activités + Conseils)",
+  "4 séances en ligne par mois d'1 heure avec une coach afro-américaine expérimentée 🇺🇸"
 ];
 
 export default function PricingCard() {
@@ -21,11 +21,14 @@ export default function PricingCard() {
             Accompagnement en Groupe
           </h3>
           <div className="flex items-baseline justify-center gap-2 mt-4">
-            <span className="font-heading text-4xl md:text-5xl font-bold text-brand-red">50 000</span>
+            <span className="font-heading text-4xl md:text-5xl font-bold text-brand-red">39 000</span>
             <span className="text-gray-500 text-lg">FCFA/mois</span>
           </div>
           <p className="text-gray-500 mt-2 text-sm">
-            76€ / 88$ (us) par mois
+            59€ / 70$ (us) par mois
+          </p>
+          <p className="text-gray-700 text-sm mt-2 font-medium">
+            + 15 000 FCFA de frais d'inscription
           </p>
           <p className="text-gray-400 text-xs mt-3 italic">
             (Paiement des deux premiers mois obligatoire au début du programme, non remboursable)
@@ -34,7 +37,7 @@ export default function PricingCard() {
 
         <div className="p-8">
           <p className="text-gray-700 text-sm md:text-base leading-relaxed mb-6">
-            Les cours en groupes constituent <strong className="text-gray-900">la base</strong> de ma pédagogie. Voici ce dont vous <strong className="text-gray-900">bénéficiez</strong> avec mes cours en groupes :
+            Les cours en groupes constituent <strong className="text-gray-900">la base</strong> de notre pédagogie. Voici ce dont vous <strong className="text-gray-900">bénéficiez</strong> avec nos cours en groupes :
           </p>
           <ul className="space-y-4">
             {benefits.map((benefit, i) => (
@@ -56,7 +59,7 @@ export default function PricingCard() {
             className="mt-8 w-full flex items-center justify-center gap-2 bg-green-500 hover:bg-green-600 text-white py-4 rounded-xl font-semibold text-lg transition-colors"
           >
             <MessageCircle size={22} />
-            Contactez-moi via WhatsApp
+            Contactez-nous via WhatsApp
           </a>
         </div>
       </div>
